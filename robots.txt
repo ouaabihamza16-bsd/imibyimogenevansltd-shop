@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://imibyimogenevansltd.shop/sitemap.xml
+Sitemap: https://iimibyimogenevansltd.shop/sitemap.xml
